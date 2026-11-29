@@ -4,7 +4,7 @@ let listaCaracteresSenha = []
 let senhaFinal = ''
 
 
-function criptografar(){
+
     senhaFinal = ''
 
     for(let i = 0; i < tamanhoSenha; i++){
@@ -23,7 +23,7 @@ function criptografar(){
         senhaFinal += listaCaracteresSenha[i];
     }
     
-}
+
 
 function descriptografar(){
 // dificil prever a qtd de caracteres que o ultimo digito da senho se tornou

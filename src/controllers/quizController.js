@@ -1,5 +1,4 @@
 var quizModel = require("../models/quizModel");
-var aquarioModel = require("../models/aquarioModel");
 
 function cadastrarQuiz(req, res) {
     // Crie uma variável que vá recuperar os valores do arquivo cadastro.html
